@@ -1,0 +1,31 @@
+Week 2 exercises 
+
+Question one:
+1.	Nurses 
+2.	Drugs 
+3.	Equipment 
+4.	Wards 
+5.	OR
+
+Question two: 
+Doctor attributes 
+1.	Dr_id 
+2.	Name 
+3.	Specialty 
+4.	Availability 
+
+Behaviours: 
+1.	getAvailability() 
+2.	getPaged()
+
+Patient attributes 
+1.	pt_id
+2.	name
+3.	ward
+4.	illness
+5.	condition 
+
+behaviours: 
+1.	getCondition()
+2.	getVitals()
+
